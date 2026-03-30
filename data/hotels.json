@@ -1,0 +1,90 @@
+[
+  {
+    "id": "hotel-royal-palace",
+    "name": "Royal Palace",
+    "rating": 4.6,
+    "location": "Delhi, India",
+    "tagline": "Luxury hotel with city view and premium rooms.",
+    "about": "Royal Palace is a luxury hotel offering premium rooms, skyline views, private transfers, and 24/7 concierge services.",
+    "facilities": [
+      "Free Wi-Fi",
+      "Infinity Pool",
+      "Restaurant",
+      "Gym",
+      "Parking"
+    ],
+    "priceLabel": "From Rs 3500 / Night",
+    "pricePerNight": {
+      "Single": 3500,
+      "Double": 4700,
+      "Suite": 6200
+    },
+    "image": "images/Hotel_1.jpg"
+  },
+  {
+    "id": "hotel-ocean-view-resort",
+    "name": "Ocean View Resort",
+    "rating": 4.8,
+    "location": "Goa, India",
+    "tagline": "Beachside resort with swimming pool and spa.",
+    "about": "Ocean View Resort blends sea-facing rooms, curated dining, a spa, and quick access to the beach for family or couple getaways.",
+    "facilities": [
+      "Free Wi-Fi",
+      "Pool",
+      "Restaurant",
+      "Spa",
+      "Airport Pickup"
+    ],
+    "priceLabel": "From Rs 4500 / Night",
+    "pricePerNight": {
+      "Single": 4500,
+      "Double": 5900,
+      "Suite": 7600
+    },
+    "image": "images/Hotel_2.avif"
+  },
+  {
+    "id": "hotel-green-valley-inn",
+    "name": "Green Valley Inn",
+    "rating": 4.4,
+    "location": "Himachal Pradesh, India",
+    "tagline": "Nature-friendly hotel near mountains and gardens.",
+    "about": "Green Valley Inn is built for relaxed mountain stays with garden dining, scenic balconies, and calm family-friendly surroundings.",
+    "facilities": [
+      "Free Wi-Fi",
+      "Garden Cafe",
+      "Restaurant",
+      "Bonfire Area",
+      "Parking"
+    ],
+    "priceLabel": "From Rs 2500 / Night",
+    "pricePerNight": {
+      "Single": 2500,
+      "Double": 3300,
+      "Suite": 4800
+    },
+    "image": "images/Hotel_3.webp"
+  },
+  {
+    "id": "hotel-city-lights",
+    "name": "City Lights Hotel",
+    "rating": 4.5,
+    "location": "Mumbai, India",
+    "tagline": "Affordable hotel in city center with best services.",
+    "about": "City Lights Hotel is a central stay option for business and city travelers, pairing efficient service with easy metro access.",
+    "facilities": [
+      "Free Wi-Fi",
+      "Business Lounge",
+      "Restaurant",
+      "Gym",
+      "Parking"
+    ],
+    "priceLabel": "From Rs 3000 / Night",
+    "pricePerNight": {
+      "Single": 3000,
+      "Double": 3900,
+      "Suite": 5400
+    },
+    "image": "images/Hotel_4.jpg"
+  }
+]
